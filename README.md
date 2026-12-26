@@ -18,11 +18,15 @@
 
 <p>Проверяем статус UFW и правила iptables:<p>
 
+</div>
+
 <img width="279" height="100" alt="скрин 3" src="https://github.com/user-attachments/assets/3daa75e4-1794-465d-8656-0453b6817ea7" />
 
 <img width="365" height="244" alt="скрин 4" src="https://github.com/user-attachments/assets/b24a118d-c75a-4f7d-a6b8-db12afecaedd" />
 
 <img width="344" height="59" alt="скрин 5" src="https://github.com/user-attachments/assets/78ee29d6-1246-4834-9f0a-eb74dab8c178" />
+
+<div align="center">
 
  # 2. Обеспечение безопасности системы
 <p>2.1. Настройка автоматических обновлений безопасности<p>
