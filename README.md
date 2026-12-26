@@ -19,7 +19,9 @@
 <p>Проверяем статус UFW и правила iptables:<p>
 
  <img width="279" height="100" alt="скрин 3" src="https://github.com/user-attachments/assets/95857f66-9b9f-4c3d-9ed7-3e0b91cb56f9" />
+ 
  <img width="365" height="244" alt="скрин 4" src="https://github.com/user-attachments/assets/5c0dd9db-7b38-4c56-9daf-17511dedb585" />
+ 
  <img width="344" height="59" alt="скрин 5" src="https://github.com/user-attachments/assets/34886baf-63d8-44a9-b322-90dde8360be3" />
 
 
